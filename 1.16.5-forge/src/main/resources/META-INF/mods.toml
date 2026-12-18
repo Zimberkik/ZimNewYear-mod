@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="zimnewyear"
+version="1.0"
+displayName="ZimNewYear"
+authors="Zimberkik"
+description='''New Year poem, music and fireworks in the End.'''
+logoFile="newyear.png"
+
+[[dependencies.zimnewyear]]
+modId="forge"
+mandatory=true
+versionRange="[36,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.zimnewyear]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5,1.17)"
+ordering="NONE"
+side="BOTH"

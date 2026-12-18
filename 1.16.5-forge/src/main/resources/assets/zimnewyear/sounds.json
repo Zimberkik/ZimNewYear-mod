@@ -1,0 +1,18 @@
+{
+  "poem": {
+    "sounds": [
+      {
+        "name": "zimnewyear:poem",
+        "stream": true
+      }
+    ]
+  },
+  "part2": {
+    "sounds": [
+      {
+        "name": "zimnewyear:part2",
+        "stream": true
+      }
+    ]
+  }
+}

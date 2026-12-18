@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.zimberkik.zimnewyear.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "zimnewyear.refmap.json",
+  "client": ["ChatMixin"],
+  "injectors": {"defaultRequire": 1}
+}
